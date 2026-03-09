@@ -1,0 +1,8 @@
+<<<<<<< HEAD
+random
+matplotlib
+=======
+random
+matplotlib
+>>>>>>> bbc6ca5c75cc95b0f8fceeb78066e9085fda8519
+numpy
